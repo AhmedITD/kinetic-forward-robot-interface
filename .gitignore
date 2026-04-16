@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Local/temp folders
+%temp%/
+
+# Large downloaded mediapipe model (will be re-downloaded)
+hand_landmarker.task
+*.task
+
+# Local ML model (optional; don't commit unless you want)
+gesture_model.pkl
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
